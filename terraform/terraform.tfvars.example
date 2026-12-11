@@ -1,0 +1,5 @@
+# Example only. Supply actual values locally.
+api_key           = "REPLACE_LOCALLY"
+secret_key        = "REPLACE_LOCALLY"
+shared_network_id = "REPLACE_LOCALLY"
+ssh_public_key    = "REPLACE_WITH_YOUR_PUBLIC_KEY"
